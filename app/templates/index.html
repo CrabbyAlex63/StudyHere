@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang=&quot;en&quot;>
+<head>
+<meta charset=&quot;UTF-8&quot;>
+<title>FlaskApp</title>
+</head>
+<body>
+<h1>Annies Icecream</h1>
+<h2>Flavours</h2>
+<ul>
+{% for subject in subjects %}
+<li>{{ subject['name'] }} - {{ subject['hours'] }}</li>
+{% endfor %}
+</ul>
+</body>
+</html>
